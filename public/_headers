@@ -1,0 +1,17 @@
+/*
+  X-Frame-Options / frame-ancestors: clickjacking protection
+  X-Content-Type-Options: prevents MIME-type sniffing
+  Referrer-Policy: only sends origin on cross-origin requests
+  Permissions-Policy: disables unused browser features
+  HSTS: forces HTTPS for 1 year (safe once HTTPS is confirmed working)
+  CSP allows: Google Fonts, FormSubmit (contact form), wa.me and social links
+*/
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-XSS-Protection: 0
+*/

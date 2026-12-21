@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://minchihq.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://minchihq.com/serve</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/business</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/apps</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/ai</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/pro</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/apis</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://minchihq.com/how-it-works</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://minchihq.com/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://minchihq.com/work</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://minchihq.com/contact</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://minchihq.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://minchihq.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>
